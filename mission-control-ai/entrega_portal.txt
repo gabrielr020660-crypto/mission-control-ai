@@ -1,0 +1,14 @@
+Global Solution 2026.1 — Mission Control AI
+
+Projeto: Mission Control AI — EnviroSat
+Turma: 1CCPJ
+Integrante: Gustavo Guedes — RM 569779; Lucas Angelo — RM 569530; Gabriel Rodrigues – RM 569322
+
+Link do repositório GitHub:
+https://github.com/gabrielr020660-crypto/mission-control-ai
+
+Link do vídeo de demonstração no YouTube:
+https://youtu.be/PDCQcrJQDvY
+
+Resumo:
+O projeto simula um sistema de monitoramento de satélite ambiental. Ele gera dados de telemetria do EnviroSat-01, avalia alertas por regras em Python e usa IA generativa pela Ollama Cloud para explicar o estado da missão em linguagem natural. O foco é conectar anomalias espaciais com impactos terrestres, como combate a incêndios, monitoramento de desmatamento e resposta ambiental rápida.
