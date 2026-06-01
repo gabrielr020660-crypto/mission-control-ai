@@ -1,7 +1,0 @@
-{
-  "normal": "Telemetria sem anomalias críticas.",
-  "incendio": "Sensor térmico elevado, indicando possível foco de incêndio.",
-  "energia_baixa": "Energia abaixo do limite seguro para operação contínua.",
-  "buffer_cheio": "Buffer de imagens quase cheio, exigindo downlink prioritário.",
-  "geolocalizacao_ruim": "Precisão de localização ruim, afetando equipes em campo."
-}
